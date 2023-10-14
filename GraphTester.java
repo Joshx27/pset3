@@ -8,9 +8,10 @@ import org.junit.Test;
 
 public class GraphTester {
     // tests for method "addEdge" in class "Graph"
-    @Test public void testAddEdge0() {
+    @Test
+    public void testAddEdge0() {
         Graph g = new Graph(2);
-        g.addEdge(0, 1);d
+        g.addEdge(0, 1);
         System.out.println(g);
         assertEquals(g.toString(), "numNodes: 2\nedges: [[false, true], [false, false]]");
     }
